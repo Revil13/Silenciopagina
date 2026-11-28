@@ -1,0 +1,253 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e8ebef;
+    color: #202a32;
+}
+
+#container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #192b3a;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0 0 10px;
+}
+
+header h2 {
+    font-size: 18px;
+    font-weight: normal;
+    margin: 0;
+}
+
+
+main {
+    padding: 70px 20px;
+}
+
+.tarjeta-jugador {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    margin-bottom: 25px;
+}
+
+.tarjeta-jugador article {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.tarjeta-jugador:hover article {
+    background-color: #d8e4ee;
+}
+
+.tarjeta-jugador img {
+    width: 230px;
+    height: 190px;
+    object-fit: cover;
+    background-color: #c5ccd3;
+    border-radius: 5px;
+}
+
+.informacion h2 {
+    font-size: 28px;
+    margin: 0 0 10px;
+}
+
+.informacion p {
+    font-size: 17px;
+}
+
+.informacion span {
+    color: #235e8c;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #192b3a;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .tarjeta-jugador article {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .tarjeta-jugador img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+}
+
+
+.pagina-perfil .contenido-perfil {
+    padding: 0;
+}
+
+/* Fotografía principal */
+
+.portada-jugador {
+    width: 100%;
+    background-color: #c5ccd3;
+}
+
+.portada-jugador img {
+    display: block;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+
+#infoDelMusico {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 45px;
+    background-color: #736862;
+    color: white;
+}
+
+#infoDelMusico > img {
+    width: 38%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.datos-jugador {
+    flex: 1;
+}
+
+.datos-jugador h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.datos-jugador ul {
+    padding-left: 22px;
+}
+
+.datos-jugador li {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+
+.seccion-video {
+    padding: 45px 30px;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+.seccion-video h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.video-pendiente {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 350px;
+    background-color: #343b44;
+    color: white;
+    border-radius: 5px;
+}
+
+
+.regresar {
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+}
+
+.regresar a {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #192b3a;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.regresar a:hover {
+    background-color: #315675;
+}
+
+
+@media (max-width: 700px) {
+
+    .portada-jugador img {
+        height: 300px;
+    }
+
+    #infoDelMusico {
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    #infoDelMusico > img {
+        width: 100%;
+        height: 280px;
+    }
+
+    .datos-jugador h2 {
+        font-size: 25px;
+    }
+
+    .datos-jugador li {
+        font-size: 15px;
+    }
+
+    .video-pendiente {
+        min-height: 220px;
+    }
+}
+
+
+.contenedor-youtube {
+    width: 100%;
+    max-width: 1000px;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+    background-color: #000000;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.contenedor-youtube iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
